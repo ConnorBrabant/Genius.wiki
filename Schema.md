@@ -1,6 +1,6 @@
-Database Schema 
+# Database Schema 
 
-Users
+## Users
 | column name | data type | details |
 | ----------- | ----------| ------- |
 | id | integer | not null, primary key|
@@ -15,7 +15,7 @@ Users
 * index on email, unique: true 
 * index on session_token, unique: true 
 
-Tracks
+## Tracks
 | column name | data type | details |
 | ----------- | ----------| ------- |
 | id | integer | not null, primary key|
@@ -29,7 +29,7 @@ Tracks
 
 * index on title
 
-Annotations 
+## Annotations 
 | column name | data type | details |
 | ----------- | ----------| ------- |
 | id | integer | not null, primary key|
@@ -44,7 +44,7 @@ Annotations
 * index on user_id 
 * index on track_id
 
-Comments 
+## Comments 
 | column name | data type | details |
 | ----------- | ----------| ------- |
 | id | integer | not null, primary key|
@@ -59,7 +59,7 @@ Comments
 * index on track_id 
 * index on annotation_id 
 
-Upvotes
+## Upvotes
 | column name | data type | details |
 | ----------- | ----------| ------- |
 | id | integer | not null, primary key|
