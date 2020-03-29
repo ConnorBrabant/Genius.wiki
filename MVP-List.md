@@ -14,9 +14,11 @@ Genius, a Genius clone, is a website that allows users to post lyrics to songs w
 
 ## 4. Annotations 
 * Logged in users can add annotations
+* Users can edit their own annotations 
 
 ## 5. Comments 
 * Logged in users can leave comments on annotations or other comments 
+* Users can edit their own comments 
 
 ## 6. Upvotes 
 * Logged in users can upvote comments or annotations
