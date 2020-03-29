@@ -4,8 +4,8 @@ Genius Design Documents
 
 Genius Live
 
--MVP List 
--Schema
--Sample State
--Frontend Routes and Components 
--Backend Routes  
+* MVP List 
+* Schema
+* Sample State
+* Frontend Routes and Components 
+* Backend Routes  
