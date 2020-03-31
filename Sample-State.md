@@ -26,20 +26,6 @@
         song_comments: [10,11]
       }
     },
-    artists: {
-      1: {
-        id: 1,
-        name: "J Cole",
-      },
-      2: {
-        id: 2,
-        username: "The Weeknd",
-      },
-      3: {
-        id: 3,
-        name: "Mac Miller",
-      }
-albums
     users: {
       1: {
         id: 1,
@@ -64,4 +50,4 @@ comments: ["Comments cannot be blank"]
 
   },
   session: { currentUserId: 1 }
-}```
+}
