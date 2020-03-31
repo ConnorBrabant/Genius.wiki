@@ -1,4 +1,4 @@
-{
+```{
   entities: {
     tracks: {
       1: {
@@ -39,6 +39,7 @@
         id: 3,
         name: "Mac Miller",
       }
+albums
     users: {
       1: {
         id: 1,
@@ -58,10 +59,9 @@
   },
   errors: {
     login: ["Incorrect username or password"],
-    annotations: ["Annotation body cannot be blank"],
-
-
+    annotations: ["Annotations cannot be blank"],
+comments: ["Comments cannot be blank"]
 
   },
-  session: { currentUserId: 25 }
-}
+  session: { currentUserId: 1 }
+}```
