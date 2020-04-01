@@ -6,7 +6,7 @@ Frontend Routes and Components
    *Primary Components 
 
 Frontend Routes 
-* /login 
-* /signup 
-* /userpage
-* /tracks/:trackId
+*/login 
+*/signup 
+*/userpage
+*/tracks/:trackId
