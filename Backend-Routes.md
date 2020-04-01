@@ -1,6 +1,5 @@
 ### HTML
-GET / StaticPagesController #root
-API Endpoints
+GET / StaticPagesController - root 
 ### Users 
 GET /api/users - retrieves user information
 POST /api/users - signs up a new user 
