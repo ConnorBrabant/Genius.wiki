@@ -8,5 +8,5 @@ Frontend Routes and Components
 Frontend Routes 
 * /login 
 * /signup 
-* /track
-* /userpage 
+* /userpage
+* /tracks/:trackId
