@@ -1,4 +1,3 @@
-```
 Component Organization: 
 * Root 
 * App
