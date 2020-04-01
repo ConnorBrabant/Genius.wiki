@@ -11,7 +11,7 @@ DELETE /api/session - user logout
 GET /api/tracks - returns information of a specific track\
 POST /api/tracks - creates a new track\
 PATCH /api/tracks/:id - edit an existing track\
-DELETE /api/tracks/:id - delete a track\
+DELETE /api/tracks/:id - delete a track
 ### Annotations
 GET /api/tracks/:id/annotations - add user to server\
 POST /api/tracks/:id/annotations - adds a new annotation to a track\
