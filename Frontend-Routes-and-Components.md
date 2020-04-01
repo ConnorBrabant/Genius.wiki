@@ -1,11 +1,11 @@
 ```
 Component Organization: 
--Root 
--App
--Primary Components 
+* Root 
+* App
+* Primary Components 
 
 Frontend Routes 
--/login 
--/signup 
--/userpage
--/tracks/:trackId
+* /login 
+* /signup 
+* /userpage
+* /tracks/:trackId
