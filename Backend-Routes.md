@@ -25,7 +25,7 @@ DELETE /api/tracks/:id/annotations/:id/comments/:id - deletes a comment from an 
 POST /api/tracks/:id/annotations/:id/comments/:id/comments - adds a comment to an existing comment
 PATCH /api/tracks/:id/annotations/:id/comments/:id/comments/:id - updates a comment on a comment
 DELETE /api/tracks/:id/annotations/:id/comments/:id/comments/:id - deletes a comment from a comment
-###Upvotes 
+### Upvotes 
 POST /api/POST /api/tracks/:id/annotations/:id - upvotes an annotation
 DELETE /api/tracks/:id/annotations/:id/annotations/:id - removes an upvote from an annotation
 POST /api/POST /api/tracks/:id/comments/:id - upvotes a comment 
